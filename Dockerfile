@@ -8,10 +8,10 @@
 #
 # Build with custom arguments:
 #
-#   $ ./scripts/build --android 34 --jdk 25.0.4_7
+#   $ ./scripts/build --android 34 --jdk 25.0.5.1_2
 #
 
-ARG jdk=25.0.4_7
+ARG jdk=25.0.5.1_2
 
 FROM eclipse-temurin:${jdk}-jdk
 ARG android=37.2
