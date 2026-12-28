@@ -30,13 +30,13 @@ available:
 ## Usage
 
 ```shell
-docker pull saschpe/android-sdk:37.2-jdk25.0.4_7
+docker pull saschpe/android-sdk:37.2-jdk25.0.5.1_2
 ```
 
 Use as a base image:
 
 ```Dockerfile
-FROM saschpe/android-sdk:37.2-jdk25.0.4_7
+FROM saschpe/android-sdk:37.2-jdk25.0.5.1_2
 RUN android sdk install emulator
 ```
 
